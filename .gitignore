@@ -1,5 +1,5 @@
-data/raw/*.csv
-data/processed/*.csv
+#data/raw/*.csv
+#data/processed/*.csv
 artifacts/*.pkl
 artifacts/*.txt
 mlruns/

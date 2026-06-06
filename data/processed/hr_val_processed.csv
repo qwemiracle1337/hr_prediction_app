@@ -1,0 +1,295 @@
+Age,Department,DistanceFromHome,Education,EducationField,EnvironmentSatisfaction,HourlyRate,JobInvolvement,JobLevel,JobRole,JobSatisfaction,MonthlyIncome,NumCompaniesWorked,OverTime,PerformanceRating,RelationshipSatisfaction,TotalWorkingYears,TrainingTimesLastYear,WorkLifeBalance,YearsAtCompany,YearsInCurrentRole,YearsSinceLastPromotion,YearsWithCurrManager,Attrition,IsSingle,Travel_Rarely,Travel_Frequently,Male,tenure_ratio,satisfaction
+24,Sales,13,2,Life Sciences,4,78,3,1,Sales Representative,2,2033,1,0,3,3,1,2,3,1,0,0,0,0,0,0,0,0,0.9999900000999989,3.0
+44,Research & Development,2,1,Life Sciences,1,72,4,1,Research Scientist,4,2011,1,0,3,4,10,5,3,10,5,7,7,0,0,1,0,0,0.9999990000010001,3.0
+31,Sales,7,3,Life Sciences,3,44,2,3,Manager,4,11557,9,0,4,3,10,3,2,5,4,0,1,0,0,1,0,1,0.49999950000050003,3.3333333333333335
+44,Research & Development,4,2,Life Sciences,3,92,4,5,Manager,1,19190,1,0,3,4,26,4,2,25,9,14,13,0,0,1,0,1,0.9615380917161186,2.6666666666666665
+36,Research & Development,9,3,Medical,4,79,2,1,Research Scientist,3,3388,0,1,3,1,2,0,2,1,0,0,0,0,0,1,0,1,0.49999750001249993,2.6666666666666665
+40,Research & Development,16,3,Life Sciences,3,84,3,3,Manufacturing Director,4,7945,6,1,3,4,18,2,2,4,2,3,3,0,1,1,0,0,0.2222220987655007,3.6666666666666665
+52,Research & Development,3,3,Medical,4,39,2,3,Manufacturing Director,3,7969,2,1,3,3,28,4,3,5,4,0,4,0,0,1,0,1,0.17857136479594116,3.3333333333333335
+43,Research & Development,6,3,Medical,1,81,2,5,Manager,3,19392,7,0,3,4,21,2,3,16,12,6,14,0,0,1,0,0,0.7619043990931433,2.6666666666666665
+35,Research & Development,27,4,Life Sciences,4,49,3,2,Manufacturing Director,3,6883,2,0,3,2,17,3,3,7,7,0,7,0,0,1,0,1,0.41176446366796254,3.0
+18,Research & Development,14,3,Medical,2,33,3,1,Research Scientist,3,1514,1,0,3,3,0,4,1,0,0,0,0,0,1,0,0,0,0.0,2.6666666666666665
+34,Research & Development,19,3,Life Sciences,2,35,2,1,Research Scientist,4,2929,1,0,3,2,10,3,3,10,9,8,7,0,0,1,0,0,0.9999990000010001,2.6666666666666665
+54,Sales,2,4,Life Sciences,3,41,2,3,Sales Executive,3,10686,6,0,3,2,13,4,3,9,4,7,0,0,0,1,0,0,0.6923071597637233,2.6666666666666665
+35,Research & Development,2,3,Medical,2,37,3,2,Laboratory Technician,2,4425,5,0,3,4,10,5,3,6,2,1,2,0,1,0,1,0,0.5999994000006,2.6666666666666665
+31,Sales,29,4,Marketing,1,91,2,2,Sales Executive,4,5468,1,0,3,1,13,3,3,12,7,5,7,0,0,1,0,0,0.9230762130182977,2.0
+51,Research & Development,6,2,Medical,2,40,2,1,Laboratory Technician,3,2838,0,0,3,2,8,6,2,7,0,7,7,0,1,0,1,0,0.8749989062513672,2.3333333333333335
+27,Research & Development,5,3,Life Sciences,3,85,3,1,Research Scientist,2,2478,1,1,3,2,4,2,2,4,3,1,2,0,1,1,0,0,0.9999975000062501,2.3333333333333335
+41,Sales,1,3,Marketing,2,49,4,3,Sales Executive,1,8392,1,0,3,3,10,2,3,10,7,0,7,0,0,1,0,1,0.9999990000010001,2.0
+38,Sales,2,2,Life Sciences,4,39,2,2,Sales Executive,4,5249,3,0,3,4,13,0,3,8,7,7,5,0,0,0,0,1,0.6153841420121985,4.0
+30,Research & Development,2,3,Medical,3,52,2,2,Manufacturing Director,4,6877,5,1,4,2,12,4,2,0,0,0,0,0,1,1,0,0,0.0,3.0
+35,Research & Development,1,4,Life Sciences,3,62,1,1,Research Scientist,4,2977,1,0,3,4,4,5,3,4,3,1,1,0,0,1,0,0,0.9999975000062501,3.6666666666666665
+29,Sales,1,3,Medical,2,48,2,1,Sales Representative,3,2800,6,1,3,3,5,3,3,3,2,0,2,0,0,1,0,0,0.5999988000024,2.6666666666666665
+31,Research & Development,22,4,Medical,4,98,3,2,Manufacturing Director,3,6179,1,1,3,4,10,3,2,10,2,6,7,0,0,1,0,1,0.9999990000010001,3.6666666666666665
+45,Research & Development,7,3,Medical,1,83,3,1,Research Scientist,3,4477,4,1,3,3,7,2,2,3,2,0,2,0,0,1,0,0,0.4285708163274053,2.3333333333333335
+40,Research & Development,8,2,Life Sciences,4,72,3,2,Healthcare Representative,4,4069,3,1,3,3,8,2,3,2,2,2,2,0,0,0,0,1,0.24999968750039064,3.6666666666666665
+28,Research & Development,10,3,Other,3,59,3,2,Research Scientist,3,3660,3,0,3,4,10,4,4,8,7,1,7,0,1,1,0,0,0.7999992000008,3.3333333333333335
+25,Sales,4,2,Life Sciences,2,99,2,2,Sales Executive,4,4487,1,1,3,2,5,3,3,5,4,1,3,0,1,1,0,0,0.9999980000040001,2.6666666666666665
+42,Research & Development,12,3,Medical,2,57,3,1,Laboratory Technician,2,2766,8,0,4,2,7,6,2,5,3,0,4,0,0,1,0,1,0.7142846938790088,2.0
+51,Research & Development,8,4,Life Sciences,1,53,1,3,Manufacturing Director,4,10650,2,0,3,4,18,2,3,4,2,0,3,0,1,0,1,1,0.2222220987655007,3.0
+35,Sales,3,4,Life Sciences,4,92,3,3,Sales Executive,4,7823,6,0,3,2,12,2,3,10,9,0,8,0,0,1,0,1,0.8333326388894676,3.3333333333333335
+41,Research & Development,12,3,Technical Degree,2,49,3,5,Research Director,3,19545,1,0,3,4,23,0,3,22,15,15,8,0,0,1,0,0,0.9565213232515986,3.0
+35,Research & Development,18,5,Life Sciences,2,48,4,2,Research Scientist,1,5208,1,0,3,4,16,2,3,16,15,1,10,0,0,1,0,1,0.9999993750003906,2.3333333333333335
+48,Research & Development,2,2,Technical Degree,4,76,4,1,Laboratory Technician,2,2559,5,0,3,3,7,4,2,1,0,0,0,0,1,1,0,1,0.14285693877580175,3.0
+45,Research & Development,2,3,Life Sciences,2,95,2,1,Research Scientist,3,2274,1,0,3,4,1,3,3,1,0,0,0,0,1,1,0,0,0.9999900000999989,3.0
+49,Sales,8,4,Technical Degree,4,56,2,4,Sales Executive,2,13120,6,0,3,2,22,3,3,9,8,2,3,0,0,1,0,1,0.40909072314058037,2.6666666666666665
+34,Research & Development,10,3,Life Sciences,2,83,3,1,Laboratory Technician,2,2008,1,0,3,2,1,3,3,1,0,1,0,0,0,1,0,1,0.9999900000999989,2.0
+33,Research & Development,3,3,Life Sciences,1,70,3,1,Research Scientist,1,3348,1,1,3,1,10,3,3,10,8,9,7,0,1,0,1,1,0.9999990000010001,1.0
+37,Research & Development,7,4,Medical,1,30,3,3,Research Director,3,13664,4,0,3,1,16,3,4,5,2,0,2,0,1,1,0,1,0.31249980468762206,1.6666666666666667
+27,Sales,9,3,Marketing,4,44,3,2,Sales Executive,4,4105,1,0,3,1,7,5,3,7,7,0,7,0,1,1,0,1,0.9999985714306123,3.0
+30,Research & Development,7,4,Life Sciences,3,49,3,2,Laboratory Technician,3,3491,1,0,3,1,10,4,2,10,7,8,9,0,0,1,0,1,0.9999990000010001,2.3333333333333335
+31,Research & Development,9,2,Medical,3,46,2,1,Research Scientist,1,2321,0,1,4,1,4,0,3,3,2,1,2,0,1,0,0,1,0.7499981250046875,1.6666666666666667
+51,Research & Development,3,3,Medical,4,98,3,4,Healthcare Representative,2,13734,3,0,3,3,21,6,3,7,7,1,0,0,1,1,0,0,0.3333331746032502,3.0
+24,Research & Development,24,3,Medical,4,49,3,1,Laboratory Technician,2,3597,8,0,4,4,6,2,3,4,3,1,2,0,1,1,0,1,0.6666655555574075,3.3333333333333335
+43,Sales,16,3,Marketing,4,80,3,4,Manager,4,16064,5,1,4,3,22,3,3,17,13,1,9,0,0,1,0,0,0.772726921487763,3.6666666666666665
+56,Sales,11,5,Marketing,4,89,2,2,Sales Executive,1,5380,4,0,3,3,6,3,3,0,0,0,0,0,0,1,0,0,0.0,2.6666666666666665
+30,Research & Development,7,3,Medical,2,48,2,1,Research Scientist,2,2141,1,0,3,2,6,3,2,6,4,1,1,0,0,1,0,1,0.9999983333361112,2.0
+34,Sales,4,3,Life Sciences,3,64,3,3,Sales Executive,4,9713,2,1,3,4,9,3,3,5,3,1,0,0,0,1,0,1,0.5555549382722909,3.6666666666666665
+23,Research & Development,4,1,Medical,3,51,3,1,Laboratory Technician,2,3295,1,0,3,3,3,3,1,3,2,1,2,0,1,1,0,0,0.9999966666777778,2.6666666666666665
+35,Research & Development,2,4,Medical,1,79,2,1,Research Scientist,4,4930,0,1,3,3,6,2,4,5,4,1,4,0,1,0,1,1,0.8333319444467593,2.6666666666666665
+39,Research & Development,1,4,Medical,3,96,3,1,Laboratory Technician,3,2232,7,0,3,3,7,1,3,3,2,1,2,0,0,1,0,0,0.4285708163274053,3.0
+28,Sales,9,4,Life Sciences,2,92,3,2,Sales Executive,4,5253,1,0,3,4,7,1,3,7,5,0,7,0,1,1,0,1,0.9999985714306123,3.3333333333333335
+33,Sales,7,3,Medical,4,54,3,2,Sales Executive,1,4373,0,0,3,1,5,2,3,4,3,0,3,0,0,0,1,1,0.7999984000032001,2.0
+26,Research & Development,6,3,Other,3,61,4,1,Laboratory Technician,4,2544,0,0,3,1,8,3,3,7,7,7,7,0,0,0,1,1,0.8749989062513672,2.6666666666666665
+38,Sales,10,2,Life Sciences,1,100,3,2,Sales Executive,4,5343,1,0,3,3,10,1,3,10,7,1,9,0,0,1,0,0,0.9999990000010001,2.6666666666666665
+35,Sales,28,4,Life Sciences,2,98,2,1,Sales Representative,3,2430,0,0,4,1,6,5,3,5,3,4,2,0,0,1,0,0,0.8333319444467593,2.0
+35,Research & Development,1,4,Life Sciences,4,40,4,1,Research Scientist,3,2506,3,0,3,3,7,0,3,2,2,2,2,0,1,1,0,0,0.2857138775516035,3.3333333333333335
+37,Research & Development,10,2,Life Sciences,4,80,4,1,Research Scientist,4,4680,3,0,3,1,4,2,3,1,0,0,0,0,1,1,0,1,0.24999937500156252,3.0
+40,Research & Development,6,3,Life Sciences,2,75,3,4,Manufacturing Director,3,13237,7,0,3,3,22,3,3,20,6,5,13,0,1,1,0,0,0.9090904958679564,2.6666666666666665
+31,Sales,20,3,Life Sciences,2,71,1,2,Sales Executive,3,4559,3,1,3,3,4,2,3,2,2,2,2,0,0,1,0,0,0.49999875000312505,2.6666666666666665
+29,Research & Development,27,3,Medical,2,66,3,2,Healthcare Representative,3,4335,4,0,3,1,11,3,2,8,7,1,1,0,0,1,0,0,0.7272720661163036,2.0
+59,Sales,3,3,Life Sciences,3,48,2,2,Sales Executive,4,5171,5,0,3,4,13,2,3,6,1,0,5,0,1,1,0,0,0.46153810650914884,3.6666666666666665
+32,Sales,7,5,Marketing,4,97,3,2,Sales Executive,4,9204,4,0,3,3,7,3,2,4,3,0,3,0,0,1,0,1,0.571427755103207,3.6666666666666665
+33,Research & Development,21,3,Medical,2,79,4,1,Laboratory Technician,2,2028,1,0,3,4,14,6,3,14,11,2,13,0,0,1,0,1,0.9999992857147959,2.6666666666666665
+27,Research & Development,9,3,Medical,4,99,3,1,Research Scientist,2,2279,1,0,3,4,7,2,2,7,7,0,3,0,1,1,0,0,0.9999985714306123,3.3333333333333335
+43,Research & Development,9,3,Life Sciences,1,52,3,1,Research Scientist,3,2438,4,0,3,3,7,2,2,3,2,1,2,0,1,0,0,1,0.4285708163274053,2.3333333333333335
+34,Research & Development,8,3,Medical,2,82,4,2,Laboratory Technician,3,4404,2,0,3,1,6,3,4,4,3,1,2,0,0,1,0,1,0.6666655555574075,2.0
+37,Human Resources,8,2,Other,3,89,3,2,Human Resources,2,4071,2,0,3,3,19,4,2,10,0,4,7,0,0,1,0,1,0.5263155124655198,2.6666666666666665
+36,Research & Development,11,3,Life Sciences,2,95,2,2,Manufacturing Director,2,6499,1,0,3,3,6,3,3,6,5,0,3,0,1,0,1,1,0.9999983333361112,2.3333333333333335
+26,Human Resources,20,2,Medical,4,69,3,1,Human Resources,2,2148,0,1,3,3,6,3,3,5,1,1,4,0,0,1,0,0,0.8333319444467593,3.0
+41,Research & Development,5,5,Medical,2,90,4,1,Research Scientist,3,2127,2,1,3,1,7,5,2,4,2,0,3,0,0,1,0,1,0.571427755103207,2.0
+32,Sales,2,1,Life Sciences,3,76,3,1,Sales Representative,1,2827,1,0,3,3,1,3,3,1,0,0,0,0,0,0,0,0,0.9999900000999989,2.3333333333333335
+35,Human Resources,26,4,Life Sciences,3,31,3,3,Human Resources,4,8837,1,1,3,3,9,2,3,9,0,1,7,0,1,1,0,0,0.9999988888901234,3.3333333333333335
+39,Sales,4,4,Life Sciences,4,47,2,2,Sales Executive,3,5902,4,0,3,3,17,1,4,15,11,5,9,0,0,1,0,0,0.882352422145634,3.3333333333333335
+59,Research & Development,18,4,Medical,4,67,3,3,Manufacturing Director,4,10512,6,0,3,4,25,6,2,9,7,5,4,0,1,1,0,1,0.3599998560000576,4.0
+29,Research & Development,9,4,Medical,4,43,3,1,Laboratory Technician,3,2974,9,0,3,3,9,2,3,5,3,1,2,0,0,1,0,0,0.5555549382722909,3.3333333333333335
+34,Research & Development,6,4,Life Sciences,3,45,2,2,Research Scientist,2,4505,6,0,3,3,12,3,3,1,0,0,0,0,0,1,0,0,0.08333326388894677,2.6666666666666665
+45,Research & Development,25,2,Life Sciences,2,93,2,2,Manufacturing Director,4,5906,0,0,3,4,10,2,2,9,8,3,8,0,0,1,0,0,0.8999991000009,3.3333333333333335
+49,Research & Development,7,4,Life Sciences,3,35,3,3,Healthcare Representative,2,10466,3,0,3,2,29,3,3,8,7,0,7,0,0,1,0,1,0.27586197384069866,2.3333333333333335
+38,Sales,3,3,Life Sciences,1,76,3,3,Sales Executive,3,10609,0,0,3,3,17,6,2,16,10,5,13,0,0,1,0,1,0.941175916955343,2.3333333333333335
+31,Research & Development,20,3,Life Sciences,2,89,3,2,Laboratory Technician,3,4197,1,0,3,1,10,2,3,10,8,0,2,0,0,1,0,1,0.9999990000010001,2.0
+30,Research & Development,9,3,Medical,3,66,3,2,Laboratory Technician,1,3072,1,0,3,3,12,4,3,12,9,6,10,0,0,0,0,1,0.9999991666673611,2.3333333333333335
+33,Sales,2,3,Marketing,4,62,3,2,Sales Executive,2,5147,8,0,3,4,13,2,2,11,7,1,7,0,1,0,0,0,0.8461531952667729,3.3333333333333335
+26,Research & Development,2,3,Life Sciences,1,57,3,1,Research Scientist,1,2042,6,1,3,2,6,2,3,3,2,1,2,0,0,0,1,1,0.4999991666680556,1.3333333333333333
+58,Research & Development,23,4,Medical,4,94,3,3,Healthcare Representative,4,10312,1,0,3,4,40,3,2,40,10,15,6,0,0,1,0,0,0.9999997500000625,4.0
+53,Research & Development,5,3,Other,3,58,3,5,Manager,3,19094,4,0,3,4,26,3,2,14,13,4,8,0,0,1,0,0,0.5384613313610264,3.3333333333333335
+27,Sales,2,2,Medical,1,89,4,2,Sales Executive,3,6500,0,0,3,2,9,5,2,8,7,0,7,0,1,1,0,0,0.8888879012356653,2.0
+40,Research & Development,8,2,Life Sciences,2,92,3,2,Manufacturing Director,1,6516,2,1,3,2,18,3,3,1,0,0,0,0,0,1,0,0,0.055555524691375174,1.6666666666666667
+38,Research & Development,10,3,Medical,3,76,3,2,Healthcare Representative,3,9824,3,0,3,3,18,4,3,1,0,0,0,0,0,1,0,0,0.055555524691375174,3.0
+44,Human Resources,1,2,Medical,2,91,2,3,Human Resources,1,10482,9,0,3,4,24,1,3,20,6,3,6,0,0,1,0,1,0.8333329861112558,2.3333333333333335
+41,Research & Development,2,4,Other,1,62,2,2,Healthcare Representative,3,6811,2,1,3,1,10,3,3,8,7,0,7,0,1,0,0,0,0.7999992000008,1.6666666666666667
+37,Sales,1,4,Medical,3,31,1,2,Sales Executive,4,9525,1,0,3,3,6,2,2,6,3,1,3,0,0,0,1,1,0.9999983333361112,3.3333333333333335
+46,Sales,1,2,Marketing,2,92,3,3,Sales Executive,1,10453,1,0,4,3,24,2,3,24,13,15,7,0,0,1,0,0,0.9999995833335069,2.0
+52,Research & Development,1,4,Life Sciences,3,65,2,5,Manager,3,19999,0,0,3,1,34,5,3,33,18,11,9,0,0,1,0,1,0.9705879498270735,2.3333333333333335
+25,Sales,24,1,Life Sciences,3,73,1,1,Sales Representative,4,1118,1,1,3,4,1,4,3,1,0,1,0,0,1,0,1,1,0.9999900000999989,3.6666666666666665
+29,Sales,20,3,Technical Degree,3,84,3,1,Sales Representative,4,2157,1,0,3,2,3,5,3,3,1,0,2,0,0,0,1,0,0.9999966666777778,3.0
+31,Sales,5,3,Marketing,4,84,3,1,Sales Representative,2,2789,1,0,3,3,2,5,2,2,2,2,2,0,0,0,1,0,0.9999950000249999,3.0
+25,Sales,9,2,Life Sciences,1,68,2,1,Sales Representative,1,4400,3,0,3,1,6,2,3,3,2,2,2,0,0,1,0,1,0.4999991666680556,1.0
+24,Research & Development,2,1,Technical Degree,1,32,3,1,Research Scientist,4,3760,1,1,3,3,6,2,3,6,3,1,3,0,1,0,1,0,0.9999983333361112,2.6666666666666665
+29,Research & Development,1,3,Technical Degree,3,85,3,1,Research Scientist,3,2058,0,0,3,4,7,1,2,6,2,1,5,0,1,1,0,1,0.8571416326548106,3.3333333333333335
+25,Sales,8,2,Other,1,85,3,2,Sales Executive,3,4907,0,1,4,2,6,3,2,5,3,0,4,0,0,1,0,0,0.8333319444467593,2.0
+35,Research & Development,4,4,Life Sciences,3,87,3,2,Research Scientist,3,4249,1,1,3,2,9,3,3,9,6,1,1,0,1,0,1,1,0.9999988888901234,2.6666666666666665
+46,Research & Development,1,4,Medical,4,40,3,5,Research Director,4,19627,9,0,3,4,23,0,3,2,2,2,2,0,0,1,0,1,0.08695648393196351,4.0
+42,Research & Development,29,3,Medical,2,56,1,2,Laboratory Technician,4,4272,4,0,3,1,16,3,3,1,0,0,0,0,1,1,0,1,0.06249996093752441,2.3333333333333335
+37,Research & Development,10,1,Life Sciences,4,82,3,1,Research Scientist,1,2782,0,1,3,2,6,3,2,5,3,4,3,0,0,1,0,0,0.8333319444467593,2.3333333333333335
+27,Research & Development,8,3,Medical,3,67,3,1,Research Scientist,4,3445,1,0,3,3,6,5,2,6,2,1,4,0,1,1,0,0,0.9999983333361112,3.3333333333333335
+38,Sales,1,3,Life Sciences,1,59,2,1,Sales Representative,1,2858,4,0,3,1,20,3,2,1,0,0,0,0,1,1,0,1,0.0499999750000125,1.0
+36,Sales,15,4,Marketing,4,88,1,2,Sales Executive,4,5406,1,0,4,1,15,4,2,15,12,11,11,0,0,0,0,1,0.9999993333337778,3.0
+27,Research & Development,4,3,Life Sciences,2,76,3,1,Research Scientist,3,2318,1,0,3,3,1,2,3,1,1,0,0,0,1,1,0,0,0.9999900000999989,2.6666666666666665
+40,Research & Development,2,2,Medical,1,49,3,5,Research Director,3,19436,0,0,3,4,22,5,3,21,7,3,9,0,0,1,0,1,0.9545450206613543,2.6666666666666665
+44,Research & Development,3,3,Life Sciences,1,89,3,1,Laboratory Technician,1,2362,4,0,3,3,10,4,4,3,2,1,2,0,0,1,0,1,0.2999997000003,1.6666666666666667
+34,Research & Development,1,4,Life Sciences,2,45,3,2,Research Scientist,4,5484,9,0,3,2,9,3,2,2,2,2,1,0,0,1,0,1,0.22222197530891633,2.6666666666666665
+36,Research & Development,12,4,Life Sciences,3,76,3,2,Manufacturing Director,3,4663,9,1,3,2,7,2,3,3,2,1,1,0,0,1,0,0,0.4285708163274053,2.6666666666666665
+28,Research & Development,2,1,Life Sciences,1,67,2,1,Research Scientist,2,3201,0,0,3,1,6,2,1,5,3,0,4,0,0,1,0,1,0.8333319444467593,1.3333333333333333
+56,Human Resources,8,4,Life Sciences,4,99,3,5,Manager,2,19717,6,0,3,1,36,4,3,7,3,7,7,0,1,1,0,1,0.19444439043211376,2.3333333333333335
+35,Research & Development,11,2,Medical,3,79,2,3,Healthcare Representative,1,9884,2,1,3,3,10,3,3,4,0,2,3,0,0,0,0,1,0.3999996000004,2.3333333333333335
+40,Research & Development,1,4,Life Sciences,2,88,3,1,Laboratory Technician,2,2387,3,0,4,3,7,3,3,4,2,0,3,0,0,1,0,1,0.571427755103207,2.3333333333333335
+41,Research & Development,6,3,Medical,4,59,3,1,Laboratory Technician,1,4721,2,1,3,3,20,3,3,18,13,2,17,0,1,1,0,1,0.899999550000225,2.6666666666666665
+30,Research & Development,1,3,Life Sciences,4,38,1,1,Laboratory Technician,3,3833,3,0,4,3,7,2,3,2,2,0,2,0,0,1,0,1,0.2857138775516035,3.3333333333333335
+46,Research & Development,18,1,Medical,1,86,3,3,Healthcare Representative,3,10527,5,0,3,4,28,3,2,2,2,1,2,0,0,0,1,0,0.07142854591837645,2.6666666666666665
+30,Research & Development,1,2,Medical,3,58,3,2,Laboratory Technician,4,4011,1,0,4,4,12,2,3,12,8,3,7,0,1,0,1,0,0.9999991666673611,3.6666666666666665
+35,Research & Development,2,3,Life Sciences,3,44,2,3,Manufacturing Director,2,10274,2,0,3,2,15,2,4,7,7,6,4,0,0,1,0,1,0.46666635555576297,2.3333333333333335
+38,Research & Development,9,2,Life Sciences,3,75,3,1,Laboratory Technician,4,2288,1,0,3,3,2,3,3,2,2,2,1,0,1,1,0,0,0.9999950000249999,3.3333333333333335
+38,Research & Development,2,5,Medical,4,92,3,1,Research Scientist,3,3057,6,1,3,2,6,0,1,1,0,0,1,0,0,1,0,1,0.16666638888935187,3.0
+44,Research & Development,28,3,Life Sciences,4,32,3,4,Research Director,1,16328,3,0,3,3,24,1,4,20,6,14,17,0,0,1,0,1,0.8333329861112558,2.6666666666666665
+27,Sales,23,1,Medical,2,36,2,2,Sales Representative,3,3540,1,0,4,4,9,5,3,9,8,5,8,0,0,1,0,0,0.9999988888901234,3.0
+28,Research & Development,2,3,Life Sciences,4,52,2,1,Laboratory Technician,4,3867,1,1,3,2,2,2,3,2,2,2,2,0,0,0,1,1,0.9999950000249999,3.3333333333333335
+42,Sales,8,4,Marketing,3,48,3,2,Sales Executive,2,6825,0,0,3,4,10,2,3,9,7,4,2,0,0,1,0,1,0.8999991000009,3.0
+32,Research & Development,10,3,Life Sciences,1,56,3,1,Research Scientist,3,3433,6,0,3,1,10,3,2,5,2,1,3,0,0,0,1,1,0.49999950000050003,1.6666666666666667
+26,Sales,4,4,Marketing,4,48,2,2,Sales Executive,4,5828,1,1,3,2,8,0,3,8,7,7,4,0,1,1,0,1,0.9999987500015626,3.3333333333333335
+29,Research & Development,1,3,Life Sciences,4,70,4,2,Healthcare Representative,3,6294,8,1,3,4,10,5,4,3,2,0,2,0,1,0,1,1,0.2999997000003,3.6666666666666665
+31,Sales,2,4,Life Sciences,4,57,3,3,Sales Executive,3,9852,1,1,3,1,10,5,2,10,8,9,6,0,0,0,0,0,0.9999990000010001,2.6666666666666665
+41,Sales,20,2,Marketing,2,70,3,1,Sales Representative,2,3140,1,1,4,4,4,5,2,4,3,0,2,0,1,1,0,0,0.9999975000062501,2.6666666666666665
+50,Research & Development,2,3,Medical,4,30,3,4,Manager,1,17856,2,0,4,3,32,3,3,2,2,2,2,0,0,0,1,0,0.0624999804687561,2.6666666666666665
+33,Research & Development,1,4,Other,4,63,3,1,Research Scientist,4,2686,1,1,3,3,10,2,2,10,9,7,8,0,1,1,0,1,0.9999990000010001,3.6666666666666665
+47,Sales,2,4,Life Sciences,4,65,2,1,Sales Representative,4,3294,1,1,3,1,3,3,2,3,2,1,2,0,1,1,0,0,0.9999966666777778,3.0
+41,Research & Development,9,4,Life Sciences,3,94,3,1,Laboratory Technician,1,2238,2,0,4,4,7,2,3,5,0,1,4,0,0,1,0,1,0.7142846938790088,2.6666666666666665
+31,Research & Development,2,1,Medical,4,59,1,1,Laboratory Technician,4,1129,1,1,3,3,1,4,3,1,0,0,0,0,0,1,0,0,0.9999900000999989,3.6666666666666665
+40,Sales,10,4,Marketing,1,67,2,3,Sales Executive,2,9705,2,0,3,2,11,2,2,1,0,0,0,0,0,1,0,1,0.09090900826453795,1.6666666666666667
+35,Research & Development,9,4,Life Sciences,3,97,2,2,Healthcare Representative,2,6540,9,0,3,3,10,5,3,1,1,0,0,0,1,1,0,1,0.0999999000001,2.6666666666666665
+35,Research & Development,18,2,Life Sciences,3,60,3,3,Manufacturing Director,4,9362,2,0,3,3,10,2,3,2,2,2,2,0,1,0,1,1,0.1999998000002,3.3333333333333335
+55,Research & Development,2,2,Medical,4,58,1,5,Manager,3,19187,4,0,3,4,23,5,3,19,9,9,11,0,0,1,0,0,0.8260865973536533,3.6666666666666665
+58,Research & Development,1,3,Medical,4,76,3,5,Research Director,1,19701,3,1,4,3,32,3,3,9,8,1,5,0,0,1,0,0,0.2812499121094024,2.6666666666666665
+37,Research & Development,5,2,Medical,4,61,3,2,Manufacturing Director,4,6347,7,0,3,3,8,2,2,6,2,0,4,0,0,1,0,1,0.7499990625011719,3.6666666666666665
+21,Research & Development,3,2,Medical,4,100,2,1,Research Scientist,3,3230,1,0,3,1,3,4,4,3,2,1,0,0,1,1,0,1,0.9999966666777778,2.6666666666666665
+31,Human Resources,2,3,Human Resources,1,62,2,2,Human Resources,1,6410,3,0,3,4,9,1,3,2,2,1,0,0,0,1,0,1,0.22222197530891633,2.0
+41,Research & Development,5,2,Life Sciences,1,95,2,1,Research Scientist,1,2107,6,0,3,1,5,2,1,1,0,0,0,0,0,0,0,1,0.19999960000080003,1.0
+36,Sales,11,2,Technical Degree,2,92,3,3,Sales Executive,4,9738,0,0,3,3,10,6,3,9,7,2,8,0,0,0,1,0,0.8999991000009,3.0
+32,Sales,19,3,Life Sciences,4,80,1,3,Sales Executive,3,9610,3,0,3,3,10,2,1,4,3,0,2,0,0,1,0,1,0.3999996000004,3.3333333333333335
+39,Research & Development,8,1,Life Sciences,3,48,3,1,Laboratory Technician,3,3755,1,0,3,1,8,3,3,8,3,0,7,0,0,0,1,0,0.9999987500015626,2.3333333333333335
+22,Research & Development,19,1,Medical,3,80,3,1,Research Scientist,4,2323,1,0,4,1,2,6,3,2,2,2,2,0,0,1,0,1,0.9999950000249999,2.6666666666666665
+43,Research & Development,12,3,Life Sciences,1,59,2,4,Research Director,2,14336,1,0,3,3,25,3,3,25,10,3,9,0,0,1,0,1,0.99999960000016,2.0
+34,Sales,3,3,Other,4,81,1,2,Sales Executive,1,4759,3,0,3,4,15,2,3,13,9,3,12,0,1,1,0,1,0.8666660888892741,3.0
+28,Research & Development,29,1,Life Sciences,3,96,1,2,Manufacturing Director,2,6549,1,0,3,2,8,2,2,8,6,1,7,0,0,1,0,1,0.9999987500015626,2.3333333333333335
+26,Research & Development,2,1,Medical,1,36,2,1,Research Scientist,4,3904,0,0,3,4,5,2,3,4,3,1,1,0,1,1,0,1,0.7999984000032001,3.0
+42,Research & Development,4,2,Technical Degree,3,58,3,5,Manager,4,19232,1,0,3,4,22,3,3,22,17,11,15,0,0,1,0,1,0.9999995454547521,3.6666666666666665
+34,Research & Development,10,4,Life Sciences,3,42,4,2,Manufacturing Director,4,4724,1,0,3,1,9,3,3,9,7,7,2,0,0,0,1,1,0.9999988888901234,2.6666666666666665
+56,Research & Development,14,4,Life Sciences,2,72,3,1,Research Scientist,2,4963,9,1,3,1,7,2,3,5,4,4,3,0,0,1,0,0,0.7142846938790088,1.6666666666666667
+29,Research & Development,1,4,Medical,1,36,3,1,Research Scientist,4,4787,9,1,3,2,4,3,4,2,2,2,2,0,0,1,0,1,0.49999875000312505,2.3333333333333335
+40,Research & Development,2,1,Medical,2,89,4,2,Healthcare Representative,3,6377,5,0,4,2,15,0,3,12,11,11,8,0,0,1,0,0,0.7999994666670223,2.3333333333333335
+24,Sales,3,2,Life Sciences,1,65,3,2,Sales Executive,3,4577,9,0,3,1,4,3,3,2,2,2,0,0,1,1,0,0,0.49999875000312505,1.6666666666666667
+36,Sales,17,2,Marketing,3,33,2,2,Sales Executive,2,5507,2,0,3,3,12,1,1,4,2,1,3,0,0,1,0,1,0.33333305555578707,2.6666666666666665
+43,Sales,15,3,Life Sciences,4,47,2,2,Sales Executive,4,6804,3,0,3,3,7,5,3,2,2,2,2,0,0,0,1,1,0.2857138775516035,3.6666666666666665
+50,Human Resources,3,3,Medical,1,99,3,5,Manager,2,18200,1,0,3,3,32,2,3,32,5,10,7,0,0,0,1,1,0.9999996875000976,2.0
+34,Research & Development,6,1,Medical,2,83,3,1,Research Scientist,1,2960,2,0,3,3,8,2,3,4,2,1,3,0,1,1,0,1,0.4999993750007813,2.0
+42,Human Resources,2,5,Medical,4,79,4,2,Human Resources,1,6272,7,0,3,1,10,3,4,4,3,0,3,0,0,0,0,1,0.3999996000004,2.0
+42,Research & Development,19,3,Medical,3,57,4,1,Research Scientist,3,2759,6,1,3,4,7,2,3,2,2,2,2,0,0,0,1,1,0.2857138775516035,3.3333333333333335
+30,Human Resources,1,3,Life Sciences,3,46,3,1,Human Resources,3,2064,0,0,4,1,6,3,4,5,3,1,3,0,0,1,0,1,0.8333319444467593,2.3333333333333335
+51,Research & Development,4,4,Life Sciences,1,34,3,1,Research Scientist,3,2461,9,1,3,3,18,2,4,10,0,2,7,0,0,1,0,1,0.5555552469137517,2.3333333333333335
+39,Sales,21,4,Life Sciences,1,32,1,2,Sales Executive,3,5736,6,0,3,3,10,1,3,3,2,1,2,0,0,0,0,0,0.2999997000003,2.3333333333333335
+37,Research & Development,2,2,Other,4,92,2,1,Laboratory Technician,3,2090,6,1,3,2,7,3,3,0,0,0,0,0,1,1,0,1,0.0,3.0
+31,Research & Development,3,4,Medical,2,73,3,3,Research Director,3,13675,9,0,3,1,9,3,3,2,2,2,2,0,0,0,1,1,0.22222197530891633,2.0
+27,Research & Development,4,3,Life Sciences,2,87,4,2,Manufacturing Director,2,6142,1,1,4,2,6,0,3,6,2,0,3,0,0,1,0,1,0.9999983333361112,2.0
+41,Research & Development,19,2,Life Sciences,3,36,3,2,Research Scientist,1,3072,2,0,3,1,17,2,2,1,0,0,0,0,0,1,0,1,0.058823494809708936,1.6666666666666667
+47,Sales,4,1,Medical,2,99,3,2,Sales Representative,3,2976,3,0,3,1,5,3,3,0,0,0,0,0,1,0,1,1,0.0,2.0
+38,Sales,3,4,Life Sciences,2,42,3,2,Sales Executive,4,6861,8,1,3,3,19,1,3,1,0,0,0,0,1,1,0,1,0.05263155124655198,3.0
+26,Research & Development,3,1,Technical Degree,3,73,3,1,Research Scientist,1,3102,0,0,4,3,7,2,3,6,4,0,4,0,1,0,1,1,0.8571416326548106,2.3333333333333335
+41,Human Resources,1,3,Human Resources,4,59,2,5,Manager,3,19189,1,0,3,2,22,3,3,22,7,2,10,0,0,1,0,1,0.9999995454547521,3.0
+30,Research & Development,5,3,Medical,2,60,3,1,Laboratory Technician,2,2422,0,0,3,1,4,3,3,3,2,1,2,0,1,0,1,0,0.7499981250046875,1.6666666666666667
+36,Research & Development,6,3,Life Sciences,4,47,3,1,Laboratory Technician,4,3210,0,0,3,3,16,4,3,15,13,10,11,0,0,1,0,1,0.9374994140628662,3.6666666666666665
+50,Sales,1,4,Other,4,81,3,2,Sales Executive,3,4728,3,1,3,4,5,4,3,0,0,0,0,0,1,0,1,1,0.0,3.6666666666666665
+24,Research & Development,23,3,Medical,2,89,4,1,Research Scientist,4,2725,1,1,3,2,6,3,3,6,5,1,4,0,0,1,0,1,0.9999983333361112,2.6666666666666665
+31,Research & Development,12,1,Medical,3,95,3,1,Research Scientist,4,3929,8,1,4,3,7,0,3,4,2,0,2,0,0,1,0,0,0.571427755103207,3.3333333333333335
+36,Sales,2,4,Life Sciences,3,51,3,2,Sales Representative,4,4502,3,0,3,3,17,2,2,13,7,6,7,0,1,1,0,0,0.7647054325262161,3.3333333333333335
+52,Sales,29,4,Life Sciences,1,40,3,1,Sales Representative,4,3482,2,0,3,2,16,3,2,9,8,0,0,0,0,0,0,1,0.5624996484377197,2.3333333333333335
+29,Research & Development,18,1,Medical,3,86,2,1,Research Scientist,4,2389,1,1,3,3,4,3,2,4,3,0,1,0,1,1,0,1,0.9999975000062501,3.3333333333333335
+34,Research & Development,15,3,Medical,2,71,3,4,Research Director,1,17007,7,0,3,4,16,3,2,14,8,6,9,0,0,0,1,1,0.8749994531253418,2.3333333333333335
+32,Research & Development,2,3,Medical,4,45,3,2,Research Scientist,2,5470,0,0,3,3,10,4,2,9,5,1,6,0,0,1,0,1,0.8999991000009,3.0
+28,Research & Development,1,3,Medical,3,67,3,1,Research Scientist,1,3591,1,0,4,3,3,3,3,3,2,1,2,0,0,1,0,0,0.9999966666777778,2.3333333333333335
+59,Research & Development,3,3,Life Sciences,3,70,2,1,Research Scientist,4,2177,3,0,3,1,7,6,3,1,0,0,0,0,0,1,0,1,0.14285693877580175,2.6666666666666665
+46,Sales,3,3,Life Sciences,3,51,3,4,Manager,2,16606,8,0,3,4,23,2,4,13,12,5,1,0,0,1,0,0,0.5652171455577628,3.0
+26,Research & Development,1,2,Life Sciences,2,90,2,1,Research Scientist,3,2933,1,1,3,3,1,3,2,1,0,1,0,0,0,1,0,0,0.9999900000999989,2.6666666666666665
+35,Sales,12,4,Other,4,36,3,2,Sales Executive,4,4581,3,1,4,1,13,2,4,11,9,6,7,0,1,0,1,1,0.8461531952667729,3.0
+33,Research & Development,5,4,Life Sciences,3,63,2,1,Research Scientist,4,2911,1,0,3,3,2,2,2,2,2,0,2,0,0,1,0,0,0.9999950000249999,3.3333333333333335
+44,Research & Development,4,3,Medical,4,50,3,2,Healthcare Representative,2,5933,9,0,3,4,10,2,2,5,2,2,3,0,1,1,0,1,0.49999950000050003,3.3333333333333335
+51,Research & Development,6,3,Life Sciences,1,51,3,5,Research Director,3,19537,7,0,3,3,23,5,3,20,18,15,15,0,1,1,0,1,0.8695648393196351,2.3333333333333335
+40,Research & Development,8,1,Medical,4,55,2,3,Research Director,2,13757,2,0,3,3,16,5,3,9,8,4,8,0,0,0,0,1,0.5624996484377197,3.0
+39,Human Resources,3,3,Human Resources,3,44,4,2,Human Resources,2,6389,9,0,3,3,12,3,1,8,3,3,6,0,0,1,0,0,0.6666661111115741,2.6666666666666665
+48,Sales,7,2,Medical,4,95,3,1,Sales Representative,3,2655,2,1,3,3,19,3,3,9,7,7,7,0,0,0,1,0,0.4736839612189678,3.3333333333333335
+31,Sales,2,4,Other,4,54,3,2,Sales Executive,1,5332,7,0,3,4,10,3,3,5,2,0,3,0,1,0,1,1,0.49999950000050003,3.0
+37,Sales,10,4,Life Sciences,4,88,2,2,Sales Executive,4,6694,2,1,3,3,8,5,3,1,0,0,0,0,0,1,0,0,0.12499984375019532,3.6666666666666665
+28,Sales,10,1,Medical,4,74,3,1,Sales Representative,2,1052,1,0,4,2,1,5,3,1,0,0,0,0,0,1,0,1,0.9999900000999989,2.6666666666666665
+19,Sales,21,3,Other,4,37,2,1,Sales Representative,2,2121,1,1,3,2,1,3,4,1,0,0,0,0,1,1,0,1,0.9999900000999989,2.6666666666666665
+37,Research & Development,11,3,Other,2,47,3,3,Research Director,4,12185,1,1,3,3,10,1,3,10,8,0,7,0,0,0,1,1,0.9999990000010001,3.0
+25,Research & Development,1,3,Medical,4,40,3,1,Research Scientist,2,2096,1,0,3,4,2,3,2,2,2,2,1,0,1,1,0,0,0.9999950000249999,3.3333333333333335
+41,Human Resources,10,4,Human Resources,2,73,2,5,Manager,4,19141,3,0,3,2,23,2,2,21,6,12,6,0,0,1,0,1,0.9130430812856168,2.6666666666666665
+22,Research & Development,16,2,Medical,4,96,4,1,Laboratory Technician,4,2935,1,1,3,2,1,2,2,1,0,0,0,0,0,0,0,1,0.9999900000999989,3.3333333333333335
+53,Research & Development,23,4,Life Sciences,4,72,3,4,Research Director,4,14275,6,0,3,3,33,0,3,12,9,3,8,0,1,1,0,0,0.36363625344355954,3.6666666666666665
+50,Research & Development,2,4,Medical,2,62,3,5,Research Director,3,19237,2,1,3,4,29,2,2,8,1,7,7,0,0,1,0,1,0.27586197384069866,3.0
+44,Research & Development,24,3,Medical,1,49,1,1,Laboratory Technician,3,3708,2,0,3,3,9,5,3,5,2,1,4,0,1,0,0,1,0.5555549382722909,2.3333333333333335
+43,Sales,2,3,Medical,4,73,3,2,Sales Executive,4,7847,1,1,3,1,10,3,3,10,9,8,8,0,0,1,0,1,0.9999990000010001,3.0
+54,Research & Development,9,2,Life Sciences,1,67,3,2,Research Scientist,3,2897,3,0,3,3,9,6,2,4,3,2,3,0,0,1,0,0,0.44444395061783265,2.3333333333333335
+36,Research & Development,6,2,Medical,2,84,3,2,Manufacturing Director,2,4941,6,0,4,4,7,0,3,3,2,0,1,0,0,1,0,1,0.4285708163274053,2.6666666666666665
+46,Sales,4,2,Marketing,4,33,2,5,Manager,2,18789,2,0,3,3,26,2,3,11,4,0,8,0,0,1,0,0,0.4230767603550922,3.0
+55,Research & Development,2,3,Medical,3,60,2,5,Research Director,1,19038,8,0,3,2,34,2,3,1,0,0,0,0,0,1,0,1,0.029411756055365862,2.0
+39,Research & Development,6,3,Life Sciences,2,32,3,3,Manufacturing Director,2,8376,4,0,3,4,9,3,3,2,0,2,2,0,1,1,0,0,0.22222197530891633,2.6666666666666665
+21,Sales,1,1,Technical Degree,1,99,2,1,Sales Representative,2,2174,1,1,3,3,3,3,3,3,2,1,2,0,1,0,1,0,0.9999966666777778,2.0
+43,Research & Development,10,4,Life Sciences,3,82,2,2,Laboratory Technician,3,5257,1,0,3,2,9,3,4,9,7,0,0,0,0,0,1,0,0.9999988888901234,2.6666666666666665
+51,Research & Development,7,4,Medical,2,34,2,2,Manufacturing Director,3,6132,2,0,3,3,10,2,3,1,0,0,0,0,0,1,0,1,0.0999999000001,2.6666666666666665
+31,Human Resources,8,2,Medical,4,96,4,1,Human Resources,2,2109,9,0,3,4,8,3,3,3,2,0,2,0,1,1,0,0,0.37499953125058594,3.3333333333333335
+33,Research & Development,3,4,Life Sciences,4,56,3,1,Research Scientist,3,2909,1,1,3,3,8,3,3,8,7,3,0,0,0,0,1,0,0.9999987500015626,3.3333333333333335
+50,Sales,3,2,Marketing,1,86,2,1,Sales Representative,3,2683,1,1,3,3,3,2,3,3,2,0,2,0,0,1,0,1,0.9999966666777778,2.3333333333333335
+45,Sales,11,2,Life Sciences,4,90,3,4,Manager,4,17650,3,0,3,2,26,4,4,9,3,1,1,0,0,1,0,0,0.3461537130178027,3.3333333333333335
+33,Research & Development,1,4,Other,3,84,4,2,Healthcare Representative,2,5488,1,1,3,1,6,2,3,6,5,1,2,0,0,0,1,0,0.9999983333361112,2.0
+28,Research & Development,24,2,Technical Degree,2,72,2,3,Healthcare Representative,1,8722,1,0,3,1,10,2,2,10,7,1,9,0,1,0,0,1,0.9999990000010001,1.3333333333333333
+18,Sales,10,3,Medical,4,69,2,1,Sales Representative,3,1200,1,0,3,1,0,2,3,0,0,0,0,0,1,1,0,0,0.0,2.6666666666666665
+35,Research & Development,25,4,Medical,3,57,3,3,Healthcare Representative,3,10388,1,1,3,3,16,3,2,16,10,10,1,0,0,1,0,0,0.9999993750003906,3.0
+38,Research & Development,3,4,Other,3,44,3,1,Research Scientist,3,2821,3,0,3,1,8,2,3,2,2,2,2,0,0,0,1,1,0.24999968750039064,2.3333333333333335
+24,Research & Development,17,2,Other,4,94,2,1,Laboratory Technician,2,2127,1,0,4,4,1,2,3,1,0,0,0,0,0,1,0,1,0.9999900000999989,3.3333333333333335
+35,Research & Development,25,2,Other,1,54,2,2,Laboratory Technician,4,3681,4,0,3,4,9,3,3,3,2,0,2,0,1,1,0,1,0.3333329629633745,3.0
+33,Research & Development,1,5,Medical,1,95,4,4,Research Director,3,16184,4,0,3,3,10,2,3,6,1,0,5,0,0,1,0,0,0.5999994000006,2.3333333333333335
+37,Research & Development,3,3,Other,4,35,3,2,Healthcare Representative,2,4107,3,0,3,1,8,3,2,4,3,0,1,0,1,1,0,0,0.4999993750007813,2.3333333333333335
+36,Research & Development,12,5,Medical,4,51,2,3,Manufacturing Director,4,8858,0,0,3,2,15,2,2,14,8,7,8,0,1,1,0,0,0.9333327111115259,3.3333333333333335
+24,Research & Development,17,1,Medical,4,41,2,2,Manufacturing Director,3,4377,1,0,3,2,5,6,3,4,2,3,2,0,0,1,0,0,0.7999984000032001,3.0
+28,Research & Development,9,3,Medical,3,77,3,1,Research Scientist,3,2377,5,0,3,2,6,2,3,2,2,2,2,0,0,1,0,0,0.33333277777870374,2.6666666666666665
+39,Research & Development,12,3,Medical,4,66,3,2,Manufacturing Director,2,5295,4,0,4,3,7,3,3,5,4,1,0,0,0,1,0,1,0.7142846938790088,3.0
+37,Research & Development,2,2,Life Sciences,3,100,2,2,Healthcare Representative,4,5163,5,0,3,4,17,2,4,1,0,0,0,0,0,0,0,1,0.058823494809708936,3.6666666666666665
+41,Research & Development,10,3,Life Sciences,4,91,2,4,Manager,1,17181,4,0,3,2,21,2,2,7,6,7,7,0,0,0,1,1,0.3333331746032502,2.3333333333333335
+25,Research & Development,19,1,Medical,4,67,3,1,Laboratory Technician,4,3669,3,0,3,3,7,6,2,3,2,1,2,0,0,1,0,1,0.4285708163274053,3.6666666666666665
+26,Research & Development,3,4,Medical,1,82,4,1,Laboratory Technician,4,4420,1,0,4,2,8,2,3,8,7,0,7,0,0,1,0,1,0.9999987500015626,2.3333333333333335
+21,Research & Development,18,1,Other,4,65,3,1,Research Scientist,4,2693,1,0,3,1,1,3,2,1,0,0,0,0,1,1,0,0,0.9999900000999989,3.0
+26,Research & Development,3,3,Life Sciences,1,89,3,1,Research Scientist,4,2061,1,0,4,1,1,5,3,1,0,0,0,0,0,1,0,0,0.9999900000999989,2.0
+53,Research & Development,2,5,Technical Degree,3,78,2,3,Manufacturing Director,4,10169,0,0,3,2,34,4,3,33,7,1,9,0,0,1,0,0,0.9705879498270735,3.0
+22,Research & Development,15,3,Medical,2,59,3,1,Laboratory Technician,4,2871,1,0,3,3,1,5,3,0,0,0,0,0,1,1,0,0,0.0,3.0
+29,Research & Development,23,2,Life Sciences,3,81,4,1,Research Scientist,3,2700,1,0,4,3,10,3,3,10,7,0,7,0,0,1,0,1,0.9999990000010001,3.0
+35,Research & Development,23,4,Medical,2,91,1,1,Laboratory Technician,3,2705,0,0,3,2,6,2,4,5,4,0,3,0,0,1,0,1,0.8333319444467593,2.3333333333333335
+34,Research & Development,2,4,Life Sciences,4,84,2,2,Manufacturing Director,1,5957,6,0,3,2,13,3,3,11,9,5,9,0,0,1,0,1,0.8461531952667729,2.3333333333333335
+25,Sales,4,1,Marketing,3,87,2,2,Sales Executive,1,4256,1,0,3,1,5,1,4,5,2,0,3,0,0,1,0,1,0.9999980000040001,1.6666666666666667
+58,Research & Development,2,3,Technical Degree,4,51,3,1,Research Scientist,3,2479,4,0,4,1,7,4,3,1,0,0,0,0,1,1,0,1,0.14285693877580175,2.6666666666666665
+32,Research & Development,5,2,Life Sciences,1,80,4,1,Research Scientist,2,3298,0,1,3,4,7,5,2,6,2,0,5,0,0,1,0,1,0.8571416326548106,2.3333333333333335
+35,Research & Development,16,3,Medical,1,84,4,1,Laboratory Technician,2,2426,0,0,3,3,6,5,3,5,4,0,3,0,0,1,0,1,0.8333319444467593,2.0
+42,Research & Development,29,3,Life Sciences,2,98,3,2,Manufacturing Director,2,4434,1,0,3,4,10,3,2,9,8,7,8,0,0,1,0,1,0.8999991000009,2.6666666666666665
+32,Research & Development,1,3,Life Sciences,4,62,2,1,Laboratory Technician,3,3730,0,1,3,4,4,2,1,3,2,1,2,0,1,1,0,1,0.7499981250046875,3.6666666666666665
+37,Research & Development,11,2,Medical,1,61,1,2,Healthcare Representative,2,4777,5,0,3,1,15,2,1,1,0,0,0,0,0,1,0,0,0.06666662222225185,1.3333333333333333
+36,Sales,1,2,Life Sciences,2,56,3,2,Sales Executive,4,6201,1,1,3,4,18,1,2,18,14,4,11,0,0,1,0,1,0.9999994444447531,3.3333333333333335
+31,Research & Development,1,3,Life Sciences,4,48,1,2,Research Scientist,1,5003,1,0,4,2,10,6,3,10,8,8,7,0,0,0,1,1,0.9999990000010001,2.3333333333333335
+28,Research & Development,1,3,Life Sciences,3,82,3,1,Research Scientist,4,2044,1,0,3,3,5,6,4,5,3,0,3,0,0,1,0,1,0.9999980000040001,3.3333333333333335
+41,Sales,2,4,Life Sciences,4,88,3,4,Manager,2,16015,1,0,3,2,22,2,3,22,10,0,4,0,1,1,0,1,0.9999995454547521,2.6666666666666665
+40,Sales,25,4,Marketing,4,57,2,3,Sales Executive,2,9094,2,1,3,3,9,2,3,5,4,1,0,0,1,1,0,1,0.5555549382722909,3.0
+33,Human Resources,3,2,Human Resources,4,57,3,1,Human Resources,2,2277,3,1,3,3,7,4,4,4,3,0,3,0,0,1,0,1,0.571427755103207,3.0
+32,Sales,26,4,Marketing,3,100,3,2,Sales Executive,4,4465,0,0,3,1,4,2,3,3,2,2,2,0,0,0,0,1,0.7499981250046875,2.6666666666666665
+38,Sales,1,4,Life Sciences,4,86,3,2,Sales Executive,2,4440,0,0,3,1,16,3,3,15,13,5,8,0,0,1,0,1,0.9374994140628662,2.3333333333333335
+35,Research & Development,2,2,Medical,2,90,3,2,Manufacturing Director,4,5762,2,0,3,3,15,6,3,7,7,1,7,0,0,0,0,1,0.46666635555576297,3.0
+43,Research & Development,11,3,Life Sciences,1,30,3,3,Healthcare Representative,3,7510,1,0,3,2,10,1,3,10,9,0,9,0,0,1,0,1,0.9999990000010001,2.0
+46,Research & Development,2,2,Life Sciences,4,82,3,3,Manufacturing Director,4,8578,3,0,3,3,12,4,2,9,8,4,7,0,0,1,0,1,0.7499993750005208,3.6666666666666665
+34,Sales,10,3,Life Sciences,4,87,3,2,Sales Executive,3,4001,1,1,3,3,15,3,3,15,14,0,7,0,0,0,0,1,0.9999993333337778,3.3333333333333335
+49,Sales,2,3,Medical,4,63,2,2,Sales Executive,2,5390,2,0,3,4,17,3,2,9,6,0,8,0,0,0,1,1,0.5294114532873805,3.3333333333333335
+32,Research & Development,6,5,Life Sciences,3,43,3,1,Research Scientist,3,3038,3,0,4,1,8,2,3,5,4,1,4,0,1,1,0,1,0.6249992187509766,2.3333333333333335
+45,Research & Development,1,4,Medical,2,44,3,2,Healthcare Representative,3,5399,4,0,3,3,12,3,3,4,2,0,3,0,1,0,1,1,0.33333305555578707,2.6666666666666665
+29,Research & Development,4,3,Technical Degree,4,91,2,1,Research Scientist,1,2109,1,0,3,3,1,2,3,1,0,0,0,0,0,1,0,0,0.9999900000999989,2.6666666666666665
+36,Research & Development,9,4,Life Sciences,1,66,4,1,Laboratory Technician,2,2810,1,0,4,2,5,3,3,5,4,0,2,0,0,0,0,1,0.9999980000040001,1.6666666666666667
+35,Research & Development,2,4,Life Sciences,4,61,3,2,Healthcare Representative,1,5093,2,0,3,1,16,2,4,1,0,0,0,0,0,0,0,0,0.06249996093752441,2.0
+22,Research & Development,3,4,Life Sciences,3,48,2,1,Research Scientist,4,2853,0,1,3,2,1,5,3,0,0,0,0,0,0,0,1,1,0.0,3.0
+37,Research & Development,1,3,Technical Degree,2,59,3,3,Manufacturing Director,4,7491,4,0,3,4,12,3,4,6,5,1,2,0,1,1,0,0,0.49999958333368055,3.3333333333333335
+23,Research & Development,26,1,Life Sciences,3,83,3,1,Research Scientist,4,2904,1,0,3,3,4,2,2,4,2,0,2,0,0,1,0,1,0.9999975000062501,3.3333333333333335
+21,Sales,22,1,Technical Degree,3,49,3,1,Sales Representative,3,3447,1,0,3,3,3,2,3,3,2,1,2,0,1,1,0,1,0.9999966666777778,3.0
+56,Research & Development,9,3,Medical,1,63,3,1,Research Scientist,3,2942,2,0,3,2,18,4,3,5,4,0,3,0,0,0,1,0,0.27777762345687584,2.0
+51,Sales,2,3,Marketing,2,52,3,3,Sales Executive,2,10596,2,0,3,2,14,5,3,4,2,3,2,0,0,0,1,1,0.2857140816327988,2.0
+29,Research & Development,10,3,Life Sciences,4,92,2,1,Research Scientist,1,2404,6,1,4,3,3,5,3,0,0,0,0,0,1,1,0,0,0.0,2.6666666666666665
+50,Research & Development,9,3,Life Sciences,1,64,3,1,Laboratory Technician,4,2380,4,0,3,2,8,5,3,1,0,0,0,0,0,1,0,1,0.12499984375019532,2.3333333333333335
+26,Sales,28,2,Marketing,1,66,3,2,Sales Executive,2,6272,1,0,4,4,6,5,4,5,3,1,4,0,0,1,0,1,0.8333319444467593,2.3333333333333335
+39,Research & Development,7,2,Medical,3,54,2,5,Manager,4,19272,1,0,3,1,21,2,3,21,9,13,3,0,0,0,1,1,0.9999995238097505,2.6666666666666665
+49,Research & Development,25,4,Life Sciences,3,84,3,1,Laboratory Technician,1,3211,1,0,3,4,10,3,2,9,6,1,4,0,0,1,0,0,0.8999991000009,2.6666666666666665
+29,Research & Development,8,1,Medical,2,79,2,2,Manufacturing Director,4,5056,1,1,3,3,10,2,2,10,7,1,2,0,0,1,0,1,0.9999990000010001,3.0
+32,Research & Development,2,3,Technical Degree,4,78,3,1,Research Scientist,1,2439,1,0,3,4,4,4,3,4,2,1,2,0,1,1,0,1,0.9999975000062501,3.0
+30,Research & Development,10,3,Medical,1,64,3,3,Manufacturing Director,3,9667,9,0,3,2,9,3,3,7,7,0,2,0,1,1,0,0,0.7777769135812072,2.0
+27,Research & Development,2,4,Life Sciences,4,33,3,1,Laboratory Technician,1,2341,1,0,3,4,1,6,3,1,0,0,0,0,0,1,0,0,0.9999900000999989,3.0
+34,Sales,1,3,Marketing,1,32,3,3,Sales Executive,4,9888,1,0,4,1,14,3,2,14,8,2,1,0,1,1,0,1,0.9999992857147959,2.0
+43,Research & Development,3,3,Life Sciences,3,96,1,5,Research Director,4,19740,3,0,3,2,25,2,3,8,7,0,7,0,0,1,0,1,0.3199998720000512,3.0
+33,Sales,9,4,Marketing,1,77,3,2,Sales Executive,1,8224,0,1,3,1,6,3,3,5,2,0,3,0,1,1,0,0,0.8333319444467593,1.0
+31,Sales,20,3,Life Sciences,3,67,4,1,Sales Representative,4,2791,0,0,3,1,3,4,3,2,2,2,2,0,0,0,1,1,0.6666644444518518,2.6666666666666665
+43,Human Resources,2,3,Life Sciences,2,97,3,1,Human Resources,4,3539,0,0,3,2,10,5,3,9,7,1,8,0,1,1,0,1,0.8999991000009,2.6666666666666665
+44,Research & Development,1,4,Life Sciences,2,78,4,2,Healthcare Representative,1,5033,2,0,3,4,10,5,3,2,0,2,2,0,0,1,0,1,0.1999998000002,2.3333333333333335
+36,Sales,13,5,Marketing,2,96,2,2,Sales Executive,1,6134,5,1,3,2,16,3,3,2,2,2,2,0,0,1,0,1,0.12499992187504883,1.6666666666666667
+56,Research & Development,1,2,Life Sciences,1,90,3,1,Research Scientist,1,2066,2,0,4,4,5,3,4,3,2,1,0,0,0,1,0,0,0.5999988000024,2.0
+37,Research & Development,1,3,Life Sciences,4,42,3,1,Research Scientist,4,2115,1,0,3,2,17,3,3,17,12,5,7,0,1,1,0,0,0.9999994117650519,3.3333333333333335
