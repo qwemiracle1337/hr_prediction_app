@@ -1,36 +1,55 @@
-import pandas as pd
-import mlflow
-from ml_model import train_model
-from predict import predict
-from save_model import save_model
-from dotenv import load_dotenv
+from __future__ import annotations
+
+import logging
 import os
+import sys
 
-load_dotenv()
+import mlflow
+import pandas as pd
+from dotenv import load_dotenv
 
-def setup_mlflow():
-    mlflow.set_tracking_uri("sqlite:///mlflow.db")
-    mlflow.set_experiment("hr-attrition-exp")
+from src.config import DATA_RAW, MLFLOW_EXPERIMENT, MLFLOW_URI, setup_logging
+from src.load_data import encode_attrition
+from src.ml_model import train_model
+from src.predict import predict
+from src.save_model import register_model
 
-def main():
+logger = logging.getLogger(__name__)
+
+
+def setup_mlflow() -> None:
+    mlflow.set_tracking_uri(MLFLOW_URI)
+    mlflow.set_experiment(MLFLOW_EXPERIMENT)
+
+
+def load_splits() -> tuple[pd.DataFrame, pd.DataFrame]:
+    train = pd.read_csv(DATA_RAW / "raw_eda_hr_train.csv")
+    test = pd.read_csv(DATA_RAW / "raw_eda_hr_test.csv")
+    train["Attrition"] = encode_attrition(train["Attrition"])
+    test["Attrition"] = encode_attrition(test["Attrition"])
+    logger.info(
+        "positives train=%s test=%s",
+        int(train["Attrition"].sum()),
+        int(test["Attrition"].sum()),
+    )
+    return train, test
+
+
+def main() -> int:
+    load_dotenv()
+    setup_logging()
     setup_mlflow()
+
     model_name = os.getenv("MODEL_NAME", "LogisticRegression")
-    print(f"Selected model: {model_name}")
-    
-    # Загрузка train/test из raw (уже должны быть созданы load_data.ipynb)
-    train = pd.read_csv('data/raw/raw_eda_hr_train.csv')
-    test = pd.read_csv('data/raw/raw_eda_hr_test.csv')
-    
-    # Убедимся, что Attrition в нужном формате
-    train['Attrition'] = train['Attrition'].astype(int)
-    test['Attrition'] = test['Attrition'].astype(int)
-    
-    print(f"Train positive: {train['Attrition'].sum()}, Test positive: {test['Attrition'].sum()}")
-    
+    logger.info("model=%s", model_name)
+
+    train, test = load_splits()
     model = train_model(train)
-    predict(model, test)
-    save_model(model, name=model_name)
-    print("Pipeline finished successfully.")
+    metrics = predict(model, test)
+    if not register_model(model, metrics, name=model_name):
+        return 1
+    return 0
+
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

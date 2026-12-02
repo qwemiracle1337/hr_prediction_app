@@ -1,6 +1,6 @@
 [![CI Pipeline](https://github.com/qwemiracle1337/hr_prediction_app/actions/workflows/ci.yml/badge.svg)](https://github.com/qwemiracle1337/hr_prediction_app/actions/workflows/ci.yml)
 
-# Прогнозирование оттока сотрудников (Attrition) в IT-компании
+# Прогнозирование оттока сотрудников в IT-компании
 
 Проект по созданию модели машинного обучения для прогнозирования увольнения сотрудников с целью своевременного выявления рисков и повышения удержания персонала.
 
@@ -54,6 +54,8 @@
 
 ## Инструменты
 - Python 3.12
+- Poetry (зависимости и in-project `.venv`)
+- pre-commit, Ruff (линтер и форматтер)
 - Pandas, NumPy
 - Scikit-learn (Pipeline, ColumnTransformer, LogisticRegression)
 - CatBoost (альтернативная модель для сравнения)
@@ -61,39 +63,41 @@
 - MLflow (мониторинг экспериментов)
 - Pytest (модульное тестирование)
 - Docker, Docker Compose
-- GitHub Actions (CI/CD)
+- GitHub Actions (CI/CD и автоматическое переобучение)
 
 ## Структура проекта
 
 ## Структура проекта
 ```
 hr_prediction_app/
-├── .github/workflows/ci.yml
-├── artifacts/ # сохранённая модель, метрики
+├── .github/workflows/
+│   ├── ci.yml
+│   └── retrain.yml          # триггер переобучения
+├── .pre-commit-config.yaml
+├── artifacts/               # кандидат, production-модель, метрики
 ├── data/
-│ ├── processed/ # обработанные данные (создаются автоматически)
-│ └── raw/ # исходный hr_data.csv и сплиты
-├── notebooks/ # EDA, load_data, ML (эксперименты)
-├── src/ # production‑код
-│ ├── init.py
-│ ├── load_data.py
-│ ├── preprocessing.py
-│ ├── ml_model.py
-│ ├── predict.py
-│ ├── save_model.py
-│ └── main_pipeline.py
-├── tests/ # юнит-тесты
-│ ├── test_load_data.py
-│ ├── test_preprocessing.py
-│ ├── test_predict.py
-│ └── test_save_model.py
+│   ├── processed/
+│   └── raw/
+├── notebooks/
+├── src/
+│   ├── __init__.py
+│   ├── config.py            # пути, порог, MIN_RECALL
+│   ├── load_data.py
+│   ├── preprocessing.py
+│   ├── ml_model.py
+│   ├── predict.py
+│   ├── save_model.py        # quality gate и регистрация версии
+│   └── main_pipeline.py
+├── tests/
 ├── .dockerignore
-├── .env # выбор модели (MODEL_NAME=LogisticRegression)
-├── .gitignore
+├── .env.example
+├── .gitignore               # .venv не коммитится, фиксируется poetry.lock
 ├── docker-compose.yml
 ├── Dockerfile
-├── mlflow.db
-├── requirements.txt
+├── poetry.lock              # воспроизводимое окружение
+├── poetry.toml              # virtualenvs.in-project = true
+├── pyproject.toml
+├── requirements.txt         # экспорт для pip/Docker-совместимости
 └── README.md
 ```
 
@@ -251,21 +255,25 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
-CMD ["python", "./src/main_pipeline.py"]
+CMD ["python", "-m", "src.main_pipeline"]
 
 ## CI/CD (GitHub Actions)
 
 - При каждом push в ветку main запускается workflow, который:
 
-- Устанавливает Python и зависимости.
+- Устанавливает Python и Poetry, ставит зависимости из `poetry.lock`.
 
-- Выполняет основной пайплайн (python src/main_pipeline.py).
+- Запускает Ruff.
 
-- Запускает тесты (pytest tests/).
+- Выполняет основной пайплайн (`python -m src.main_pipeline`) с quality gate.
+
+- Запускает тесты (`pytest tests/`).
 
 - Собирает Docker-образ.
 
 - Сохраняет образ в tar-архив и загружает его как артефакт Actions.
+
+Отдельный workflow `retrain.yml` запускает то же переобучение по расписанию, по изменению `data/raw` или вручную.
 
 ## Логируемые данные
 
@@ -287,26 +295,91 @@ CMD ["python", "./src/main_pipeline.py"]
 
 - Проект готов к практическому использованию и может служить основой для дальнейшего улучшения (добавление новых признаков, замена модели на градиентный бустинг).
 
+# Автоматическое переобучение модели
+
+Процесс реализован пайплайном `python -m src.main_pipeline` и GitHub Actions workflow `.github/workflows/retrain.yml`. BPMN-схему можно отрисовать по этапам ниже.
+
+## Триггер
+- расписание: каждый понедельник 03:00 UTC (`cron` в `retrain.yml`);
+- появление новых данных: push в `data/raw/**`;
+- ручной запуск: `workflow_dispatch` в GitHub Actions;
+- локально: `poetry run python -m src.main_pipeline`.
+
+## Получение и подготовка данных
+Загружаются актуальные сплиты `data/raw/raw_eda_hr_train.csv` и `raw_eda_hr_test.csv`. Целевая колонка `Attrition` приводится к 0/1. Feature engineering (удаление констант/ID, бинарные флаги, `tenure_ratio`, `satisfaction`) выполняется одной функцией `feature_engineering` и для обучения, и для оценки — без расхождения train/serve.
+
+## Обучение новой версии
+`ImbPipeline`: StandardScaler + OneHotEncoder → SMOTE → LogisticRegression (`C=0.1`, `class_weight=balanced`). Параметры и время обучения пишутся в MLflow.
+
+## Проверка качества
+На отложенном тесте считаются recall, accuracy, F1, ROC-AUC (порог `THRESHOLD=0.5`). Отчёт сохраняется в `artifacts/`.
+
+## Решение о публикации
+Quality gate (`src/save_model.py`):
+- recall ≥ `MIN_RECALL` (0.65);
+- recall не хуже текущей production-метрики, если она уже есть.
+
+## Регистрация версии (успех)
+Кандидат всегда пишется в `artifacts/{MODEL_NAME}.pkl`. При прохождении gate:
+- копия в `artifacts/production_model.pkl`;
+- версионированный файл `{MODEL_NAME}_{UTC}.pkl`;
+- метрики в `artifacts/production_metrics.txt`;
+- артефакты загружаются job'ом retraining.
+
+## Деплой
+Успешный прогон CI/retrain собирает Docker-образ `hr-model:latest`. Production-сервис читает `production_model.pkl` (контейнер монтирует `./artifacts`). Обновление образа/артефактов и есть выкат новой версии.
+
+## Действия при неуспехе
+Модель **не** промоутится: production-файлы не перезаписываются. В `artifacts/reject_reason.txt` пишется причина, пайплайн завершается с кодом 1, workflow помечается failed, в логе: «Keep previous production model». В проде остаётся предыдущая версия.
+
+```mermaid
+flowchart TD
+    T[Триггер: cron / новые данные / ручной запуск] --> D[Загрузка и подготовка данных]
+    D --> TR[Обучение кандидата]
+    TR --> Q[Оценка качества на тесте]
+    Q --> G{Quality gate: recall >= MIN_RECALL<br/>и не хуже production?}
+    G -->|да| R[Регистрация версии + production_model.pkl]
+    R --> DEP[Сборка Docker-образа / выкат артефактов]
+    G -->|нет| F[Отказ: reject_reason.txt<br/>прод не меняется]
+```
+
 # Основные команды запуска
 
-## Локальный запуск пайплайна
+Виртуальное окружение создаётся **внутри репозитория** (`.venv`) за счёт `poetry.toml` (`virtualenvs.in-project = true`). В Git фиксируется lock-файл, а не бинарники интерпретатора: так окружение воспроизводится на Windows/Linux/CI одинаково.
 
-### Установка зависимостей
 ```
-pip install -r requirements.txt
+pip install poetry
+poetry install
+poetry run pre-commit install
 ```
+
+### Линтер
+```
+poetry run ruff check src tests
+poetry run ruff format src tests
+```
+
 ### Запуск основного пайплайна
 ```
-python src/main_pipeline.py
+poetry run python -m src.main_pipeline
 ```
+
 ### Запуск тестов
 ```
-pytest tests/ -v
+poetry run pytest tests/ -v
 ```
+
 ### Запуск MLflow UI
 ```
-mlflow ui --backend-store-uri sqlite:///mlflow.db
+poetry run mlflow ui --backend-store-uri sqlite:///mlflow.db
 ```
+
+### Альтернатива без Poetry
+```
+pip install -r requirements.txt
+python -m src.main_pipeline
+```
+
 ### Docker
 #### Сборка образа
 ```
