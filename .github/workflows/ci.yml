@@ -2,9 +2,9 @@ name: CI Pipeline
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [main, master]
   pull_request:
-    branches: [ main, master ]
+    branches: [main, master]
 
 jobs:
   test:
@@ -16,37 +16,38 @@ jobs:
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: "3.12"
 
-      - name: Cache pip dependencies
+      - name: Install Poetry
+        uses: snok/install-poetry@v1
+        with:
+          version: 1.8.5
+          virtualenvs-create: true
+          virtualenvs-in-project: true
+
+      - name: Cache Poetry venv
         uses: actions/cache@v4
         with:
-          path: ~/.cache/pip
-          key: ${{ runner.os }}-pip-${{ hashFiles('requirements*.txt') }}
+          path: .venv
+          key: venv-${{ runner.os }}-${{ hashFiles('poetry.lock') }}
 
       - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
-          pip install pytest pytest-cov
+        run: poetry install --no-interaction --no-root --with dev
+
+      - name: Lint
+        run: poetry run ruff check src tests
 
       - name: Run main pipeline
-        run: |
-          echo "Запуск основного пайплайна"
-          python src/main_pipeline.py
+        run: poetry run python -m src.main_pipeline
 
       - name: Run tests
-        run: |
-          echo "Запуск тестов"
-          pytest tests/ -v --cov=src
+        run: poetry run pytest tests/ --cov=src
 
       - name: Build Docker image
-        run: |
-          docker build -t hr-model:latest .
+        run: docker build -t hr-model:latest .
 
       - name: Save image to tar
-        run: |
-          docker save hr-model:latest -o hr-model.tar
+        run: docker save hr-model:latest -o hr-model.tar
 
       - name: Upload image artifact
         uses: actions/upload-artifact@v4

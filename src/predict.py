@@ -1,44 +1,52 @@
-import pandas as pd
-import numpy as np
-import os
+from __future__ import annotations
+
+import logging
+from typing import Any
+
 import mlflow
-from sklearn.metrics import recall_score, accuracy_score, f1_score, roc_auc_score, classification_report
-from ml_model import _simple_eng
+import pandas as pd
+from sklearn.metrics import (
+    accuracy_score,
+    classification_report,
+    f1_score,
+    recall_score,
+    roc_auc_score,
+)
 
-THRESHOLD = 0.5  # можно изменить на 0.66, если хотите
+from src.config import ARTIFACTS_DIR, MLFLOW_EXPERIMENT, THRESHOLD
+from src.preprocessing import feature_engineering
 
-def predict(model, df_test: pd.DataFrame):
-    X_test = df_test.drop('Attrition', axis=1)
-    y_test = df_test['Attrition']
-    
-    # Применяем ту же feature engineering
-    X_test = _simple_eng(X_test)
-    
+logger = logging.getLogger(__name__)
+
+
+def predict(model: Any, df_test: pd.DataFrame) -> dict[str, float]:
+    X_test = feature_engineering(df_test.drop(columns=["Attrition"]))
+    y_test = df_test["Attrition"]
+
     probs = model.predict_proba(X_test)[:, 1]
     y_pred = (probs >= THRESHOLD).astype(int)
-    
-    recall = recall_score(y_test, y_pred)
-    accuracy = accuracy_score(y_test, y_pred)
-    f1 = f1_score(y_test, y_pred)
-    roc_auc = roc_auc_score(y_test, probs)
+
+    metrics = {
+        "recall": float(recall_score(y_test, y_pred)),
+        "accuracy": float(accuracy_score(y_test, y_pred)),
+        "f1": float(f1_score(y_test, y_pred)),
+        "roc_auc": float(roc_auc_score(y_test, probs)),
+    }
     report = classification_report(y_test, y_pred)
-    
-    root_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    artifacts_dir = os.path.join(root_dir, 'artifacts')
-    os.makedirs(artifacts_dir, exist_ok=True)
-    
-    with open(os.path.join(artifacts_dir, 'recall_score.txt'), 'w') as f:
-        f.write(f"Recall: {recall}")
-    with open(os.path.join(artifacts_dir, 'classification_report.txt'), 'w') as f:
-        f.write(report)
-    
-    mlflow.set_experiment("hr-attrition-exp")
+
+    ARTIFACTS_DIR.mkdir(parents=True, exist_ok=True)
+    (ARTIFACTS_DIR / "recall_score.txt").write_text(f"Recall: {metrics['recall']}")
+    (ARTIFACTS_DIR / "classification_report.txt").write_text(report)
+
+    mlflow.set_experiment(MLFLOW_EXPERIMENT)
     with mlflow.start_run(run_name="Evaluation", nested=True):
-        mlflow.log_metric("recall", recall)
-        mlflow.log_metric("accuracy", accuracy)
-        mlflow.log_metric("f1", f1)
-        mlflow.log_metric("roc_auc", roc_auc)
+        mlflow.log_metrics(metrics)
         mlflow.log_text(report, "classification_report.txt")
-    
-    print(f"Test Recall: {recall:.4f}, Accuracy: {accuracy:.4f}, F1: {f1:.4f}")
-    return recall
+
+    logger.info(
+        "recall=%.4f accuracy=%.4f f1=%.4f",
+        metrics["recall"],
+        metrics["accuracy"],
+        metrics["f1"],
+    )
+    return metrics
